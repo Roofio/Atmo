@@ -29,7 +29,7 @@ dist: build
 	cd dist && zip -r $(NAME).zip $(NAME)
 
 clean:
-    $(PY) -c "import shutil; \
+	$(PY) -c "import shutil; \
     shutil.rmtree('build', ignore_errors=True); \
     shutil.rmtree('dist', ignore_errors=True)"
 
